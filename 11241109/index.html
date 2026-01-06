@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="card" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 10px 10px;             
+    background-color: rgba(255, 255, 255, 0.90);;       
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    height: 55px;
+    box-sizing: border-box;
+    position: fixed;    
+    top: 0;               
+    left: 0;           
+    width: 100%;          
+    z-index: 1000;        
+}
+.logo a {
+    background-color: white;     
+    color: #213651;
+    padding: 8px 20px;
+    border-radius: 30px;           
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-flex;  
+    align-items: center; 
+    gap: 8px;
+}
+
+.home-icon {
+    width: 15px;  
+    height: auto; 
+    display: block;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 15px;                     
+}
+
+
+.botton {
+    color: black;                
+    background-color: #B0BCD4;    
+    padding: 6px 18px;
+    border-radius: 20px;           
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;  
+}
+
+
+.botton:hover {
+    background-color: #213651;
+    color: white;
+}
+.bj{
+    display: flex;
+    align-items: center;
+}
+.main {
+    display: flex;
+    flex-direction: row;  
+    align-items: center;  
+    justify-content: center; 
+    width: 1080px;
+    height: 365px;
+    gap: 50px;
+    margin: 60px auto 10px;
+    box-sizing: border-box;
+    background-image: url(syashin/photo.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.img {
+    width: 100%;
+ }
+.card {
+    width: 272px;
+    height: 505px;
+    border: 1.5px solid #00305f;
+    background-color:white;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.card-content {
+    padding: 0px 14px 25px 14px;
+    display: flex;
+    flex-direction: column;   
+    flex-grow: 1;           
+}
+.card-content h3,p {
+    margin: 0;
+}
+.card-content h3 {
+    margin:  0;
+    font-size: 35px;
+    text-align: center;
+}
+.card-content p {
+    margin: 0;
+    font-size: 23px;
+    text-align: center;
+}
+
+section  {
+    display: flex;
+    gap: 36px;
+    justify-content: center;
+    margin-bottom: 38px;
+}
+.cbottons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;           
+    margin-top: auto; 
+    padding-bottom: 0px;
+}
+.cbotton{
+    color: #00305f;                
+    border: 1.5px solid #00305f;    
+    background-color: white;       
+    border-radius: 20px;           
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;         
+    width: 252px;                 
+    height: 36px;                  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+.cbotton:hover {
+    background-color: #213651;
+    color: white;
+}
+</style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">
+        <a href="home.html" class="home-btn">
+            <img src="syashin/map.jpg"alt="icon"class="home-icon">日本旅遊 
+        </a>
+    </div>
+      
+    <nav class="nav-links">
+        <a href="#" class="botton">首頁</a>
+        <a href="#" class="botton">現在就跟團</a>
+        <a href="#" class="botton">查看更多</a>
+        <a href="#" class="botton">登入/註冊 </a>
+    </nav>
+</header>
+    <div class="main">
+        
+        <img src="syashin/fujisan.jpg">
+    </div>
+
+
+<section >
+    <div class="card">
+    <img class="card-image" src="syashin/tokyo1.jpg" alt="image1">
+    <div class="card-content">
+    <h3 class="card-title">TOKYO</h3>
+    <p class="card-intro">東京是日本的首都，融合傳統與現代風貌，擁有繁華的商業區、美麗的神社與豐富的美食文化，是亞洲最具魅力的國際都市之一。
+    </p>
+    <div class="cbottons">
+        <a href="https://www.japan.travel/tw/destinations/kanto/tokyo/" class="cbotton">了解更多</a>
+    </div>
+    </div>
+    </div>
+
+    <div class="card">
+    <img class="card-image" src="syashin/fukuoka1.jpg" alt="image1">
+    <div class="card-content">
+    <h3 class="card-title">FUKUOKA</h3>
+    <p class="card-intro">福岡位於日本九州北部，是一座充滿活力的港口城市，以美味的拉麵、美麗的海景與熱情的祭典聞名，融合傳統與現代魅力。
+    </p>
+    <div class="cbottons">
+        <a href="https://www.japan.travel/tw/destinations/kyushu/fukuoka/" class="cbotton">了解更多</a>
+    </div>
+    </div>
+    </div>
+
+    <div class="card">
+    <img class="card-image" src="syashin/osaka1.jpg" alt="image1">
+    <div class="card-content">
+    <h3 class="card-title">OSAKA</h3>
+    <p class="card-intro">大阪是日本關西地區的商業中心，以熱鬧的街頭文化、美食天堂與友善的人情味著稱，也是體驗日本活力與歡樂的代表城市。
+    <div class="cbottons">
+        <a href="https://www.japan.travel/tw/destinations/kansai/osaka/" class="cbotton">了解更多</a>
+    </div>
+    </div>
+    </div>
+    </div>
+</section >
+
+
+<section >
+    <div class="card">
+    <img class="card-image" src="syashin/kyodo1.jpg" alt="image1">
+    <div class="card-content">
+    <h3 class="card-title">KYODO</h3>
+    <p class="card-intro">京都是日本古都，擁有眾多神社、寺院與傳統建築，四季風景優美，展現深厚的文化底蘊與古典魅力，是感受日本歷史的最佳城市。
+    </p>
+    <div class="cbottons">
+        <a href="https://www.japan.travel/tw/destinations/kansai/kyoto/around-kyoto-station/" class="cbotton">了解更多</a>
+    </div>
+    </div>
+    </div>
+
+    <div class="card">
+    <img class="card-image" src="syashin/nara1.jpg" alt="image1">
+    <div class="card-content">
+    <h3 class="card-title">NARA</h3>
+    <p class="card-intro">奈良是日本古都之一，以悠久歷史、壯麗寺院與自由漫步的梅花鹿聞名，充滿古樸氣息與文化遺產，是體驗日本傳統魅力的好地方。
+    </p>
+    <div class="cbottons">
+        <a href="https://www.japan.travel/tw/destinations/kansai/nara/" class="cbotton">了解更多</a>
+    </div>
+    </div>
+    </div>
+
+    <div class="card">
+    <img class="card-image" src="syashin/kumamoto1.jpg" alt="image1">
+    <div class="card-content">
+    <h3 class="card-title">KUMAMOTO</h3>
+    <p class="card-intro">熊本位於日本九州中部，以雄偉的熊本城、自然景觀與溫泉聞名，擁有豐富歷史與文化，是一座兼具活力與古風的迷人城市。
+    <div class="cbottons">
+        <a href="https://www.japan.travel/tw/destinations/kyushu/kumamoto/" class="cbotton">了解更多</a>
+    </div>
+    </div>
+    </div>
+    </div>
+</section >
+</body>
+</html>
